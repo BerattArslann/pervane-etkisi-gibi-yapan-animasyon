@@ -1,0 +1,1 @@
+# pervane-etkisi-gibi-yapan-animasyon
